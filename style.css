@@ -1,0 +1,180 @@
+:root {
+  color-scheme: light;
+  --cream: #fdf6f3;
+  --powder: #f3d9d8;
+  --rose: #dfadb0;
+  --burgundy: #7a2638;
+  --ink: #40202a;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font: 500 1.0625rem/1.6 Quicksand, "Trebuchet MS", sans-serif;
+}
+
+h1, h2, h3, p, ul, figure { margin: 0; }
+h1, h2 { line-height: 1.15; font-weight: 600; text-wrap: balance; }
+h1 { font-size: clamp(2.5rem, 6vw, 4.25rem); }
+h2 { font-size: clamp(1.75rem, 3.5vw, 2.4rem); margin-bottom: 1rem; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--burgundy); outline-offset: 3px; }
+
+.hand { font-family: Caveat, "Segoe Script", cursive; font-weight: 600; }
+
+.notice {
+  padding: .5rem 1rem;
+  background: var(--burgundy);
+  color: #fff;
+  font-size: .9rem;
+  text-align: center;
+}
+
+/* Every band shares the same side margins */
+.top, main > section, footer {
+  padding-inline: max(1.25rem, calc((100% - 68rem) / 2));
+}
+main > section { padding-block: clamp(3rem, 8vw, 6rem); }
+
+.top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0 1.5rem;
+  padding-block: .75rem;
+  background: var(--powder);
+}
+.brand { font-size: 1.25rem; font-weight: 700; text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
+nav a { padding-block: .6rem; text-decoration: none; }
+nav a:hover { text-decoration: underline; text-underline-offset: .3em; }
+
+.button {
+  display: inline-block;
+  padding: .8rem 1.6rem;
+  border: 0;
+  border-radius: 2rem;
+  background: var(--burgundy);
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+.button:hover { background: var(--ink); }
+
+/* Welcome */
+main > .hero {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 2rem;
+  padding-block: 0;
+  background: var(--powder);
+}
+.hero-text { align-self: center; padding-block: 4rem; }
+.hero .hand { display: block; color: var(--burgundy); font-size: 1.2em; }
+.hero p { max-width: 32rem; margin: 1.25rem 0 2rem; font-size: 1.2rem; }
+.hammock { display: block; width: 100%; max-height: 34rem; }
+
+/* Teacher */
+.teacher {
+  display: grid;
+  grid-template-columns: 17rem minmax(0, 36rem);
+  align-items: center;
+  gap: clamp(2rem, 6vw, 5rem);
+}
+.teacher p + p { margin-top: 1rem; }
+.polaroid {
+  padding: .8rem .8rem .5rem;
+  background: #fff;
+  box-shadow: 0 .5rem 1.5rem rgb(122 38 56 / .16);
+  transform: rotate(-3deg);
+}
+.polaroid svg { display: block; width: 100%; }
+.polaroid figcaption { padding-top: .4rem; font-size: 1.7rem; text-align: center; }
+
+/* Schedule */
+.schedule { background: var(--rose); }
+.week { margin-block: 2rem; border-bottom: 1px solid #fff; }
+.day {
+  display: grid;
+  grid-template-columns: 10rem 1fr;
+  align-items: center;
+  border-top: 1px solid #fff;
+}
+.day h3 { font-size: 1.4rem; font-weight: 600; }
+.day ul {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  padding: 0;
+  list-style: none;
+}
+.slot {
+  display: block;
+  height: 100%;
+  padding: .9rem;
+  line-height: 1.35;
+  text-decoration: none;
+}
+.slot time { display: block; font-weight: 700; }
+.slot:hover { background: var(--cream); }
+.slot.satsang { background: var(--burgundy); color: #fff; }
+.slot.satsang:hover { background: var(--ink); }
+.satsang-note { max-width: 40rem; }
+
+/* Training and birth chart */
+.more { display: grid; grid-template-columns: 1.3fr 1fr; gap: 1.5rem; }
+.more article { padding: clamp(1.5rem, 4vw, 2.75rem); border-radius: 1rem; }
+.more ul { margin-top: 1rem; padding-left: 1.2rem; }
+.training { background: var(--powder); }
+.chart { background: var(--burgundy); color: #fff; }
+
+/* Form */
+.reserve {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem clamp(2rem, 6vw, 5rem);
+  background: var(--powder);
+}
+form { display: grid; }
+label { margin-bottom: .3rem; font-weight: 700; }
+input, select {
+  width: 100%;
+  min-height: 3rem;
+  margin-bottom: 1.1rem;
+  padding: .6rem .8rem;
+  border: 1px solid #a8646e;
+  border-radius: .5rem;
+  background: #fff;
+  color: inherit;
+  font: inherit;
+}
+form .button { justify-self: start; }
+#message:not(:empty) {
+  margin-top: 1.25rem;
+  padding: 1rem;
+  border-radius: .5rem;
+  background: #fff;
+  overflow-wrap: anywhere;
+}
+
+footer { padding-block: 2rem; font-size: .95rem; }
+
+@media (max-width: 44rem) {
+  main > .hero, .teacher, .more, .reserve { grid-template-columns: 1fr; }
+  .hero-text { padding-block: 3rem 0; }
+  .hammock { max-height: 20rem; }
+  .polaroid { width: min(15rem, 80%); margin-inline: auto; }
+  .day { grid-template-columns: 1fr; padding-block: .9rem; }
+  .day ul { grid-template-columns: 1fr; }
+  .slot { display: flex; gap: 1rem; padding: .65rem .5rem; border-radius: .4rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

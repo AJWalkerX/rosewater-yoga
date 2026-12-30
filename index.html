@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Bir yoga eğitmeni için hazırlanmış hayali örnek site.">
+  <title>Rosewater Yoga (örnek site)</title>
+  <meta name="claude:search" content="Hayali bir yoga stüdyosu ve eğitmeni için Türkçe, tek sayfalık örnek web sitesi. Haftalık ders ve satsang programı, eğitmenlik eğitimi, doğum haritası okuması ve yalnızca onay mesajı gösteren örnek rezervasyon formu içerir. Pudra pembesi ve bordo renkler, hamak ve çiçek çizimleri.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Quicksand:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <p class="notice">Bu hayali bir örnek sitedir. Stüdyo, eğitmen ve etkinlikler gerçek değildir.</p>
+
+  <header class="top">
+    <a class="brand" href="#home">Rosewater Yoga</a>
+    <nav aria-label="Ana menü">
+      <a href="#teacher">Eğitmen</a>
+      <a href="#schedule">Program</a>
+      <a href="#more">Eğitim</a>
+      <a href="#reserve">Yer ayır</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <h1>Olduğun gibi gel. <span class="hand">Çaya da kal.</span></h1>
+        <p>Küçük gruplarla mat ve hamak yogası, pazar günleri de birlikte oturmak isteyen herkese açık satsang.</p>
+        <a class="button" href="#reserve">Yerini ayır</a>
+      </div>
+      <!-- Drawing: a yoga hammock with blossoms -->
+      <svg class="hammock" viewBox="0 0 420 480" aria-hidden="true">
+        <path d="M120 0C112 150 70 300 210 392C350 300 308 150 300 0H278C282 150 292 262 210 318C128 262 138 150 142 0Z" fill="#c98088"/>
+        <path d="M120 0C112 150 70 300 210 392C160 340 118 230 130 0Z" fill="#b5656f"/>
+        <path d="M300 0C308 150 350 300 210 392C262 338 302 220 290 0Z" fill="#dda3a8"/>
+        <ellipse cx="210" cy="446" rx="118" ry="11" fill="#7a2638" opacity=".13"/>
+        <path d="M420 92C372 98 338 122 316 164M372 105C362 84 350 72 334 66" fill="none" stroke="#7a2638" stroke-width="4" stroke-linecap="round"/>
+        <defs>
+          <g id="blossom">
+            <g fill="#fff6f4" stroke="#d58d95" stroke-width="1.5">
+              <ellipse cy="-11" rx="8" ry="11"/>
+              <ellipse cy="-11" rx="8" ry="11" transform="rotate(72)"/>
+              <ellipse cy="-11" rx="8" ry="11" transform="rotate(144)"/>
+              <ellipse cy="-11" rx="8" ry="11" transform="rotate(216)"/>
+              <ellipse cy="-11" rx="8" ry="11" transform="rotate(288)"/>
+            </g>
+            <circle r="4" fill="#7a2638"/>
+          </g>
+        </defs>
+        <use href="#blossom" x="316" y="166"/>
+        <use href="#blossom" x="352" y="118"/>
+        <use href="#blossom" x="332" y="64"/>
+        <use href="#blossom" x="394" y="92"/>
+      </svg>
+    </section>
+
+    <section class="teacher" id="teacher">
+      <figure class="polaroid">
+        <!-- Drawing: a seated figure, used in place of a photo -->
+        <svg viewBox="0 0 240 240" role="img" aria-label="Bağdaş kurmuş oturan bir kişinin çizimi">
+          <rect width="240" height="240" fill="#e9bfc1"/>
+          <circle cx="120" cy="112" r="84" fill="#f8e3e0"/>
+          <circle cx="120" cy="50" r="10" fill="#4a1a26"/>
+          <circle cx="120" cy="76" r="20" fill="#4a1a26"/>
+          <path d="M120 98C96 98 88 112 90 134L96 178H144L150 134C152 112 144 98 120 98Z" fill="#7a2638"/>
+          <path d="M94 116C78 134 68 154 62 176M146 116C162 134 172 154 178 176" fill="none" stroke="#7a2638" stroke-width="12" stroke-linecap="round"/>
+          <path d="M44 194C70 168 170 168 196 194C176 212 64 212 44 194Z" fill="#4a1a26"/>
+        </svg>
+        <figcaption class="hand">Elara Wren</figcaption>
+      </figure>
+      <div>
+        <h2>Elara ile tanış</h2>
+        <p>Elara Wren’in dersleri sakin ilerler; anlatımı açıktır, her harekette farklı seçenekler sunar. Yogaya matta başladı, hamakla sonra tanıştı, şimdi ikisini de öğretiyor.</p>
+        <p>Yogada yeni misin? “İlk Adım” dersleriyle başla. Esnek olman gerekmiyor, her duruşun daha kolay bir hali var.</p>
+      </div>
+    </section>
+
+    <section class="schedule" id="schedule">
+      <h2>Stüdyoda bu hafta</h2>
+      <p>Bir derse dokun, rezervasyon formunda seçili gelsin.</p>
+      <div class="week">
+        <div class="day">
+          <h3>Pazartesi</h3>
+          <ul>
+            <li><a class="slot" href="#reserve" data-class="Pazartesi 12:00, Hamak Yoga’ya İlk Adım"><time>12:00</time> <span>Hamak Yoga’ya İlk Adım</span></a></li>
+            <li><a class="slot" href="#reserve" data-class="Pazartesi 18:30, Yoga’ya İlk Adım"><time>18:30</time> <span>Yoga’ya İlk Adım</span></a></li>
+            <li><a class="slot" href="#reserve" data-class="Pazartesi 19:30, Ters Duruşlar"><time>19:30</time> <span>Ters Duruşlar</span></a></li>
+          </ul>
+        </div>
+        <div class="day">
+          <h3>Salı</h3>
+          <ul>
+            <li><a class="slot" href="#reserve" data-class="Salı 18:30, Hamak Yoga’ya İlk Adım"><time>18:30</time> <span>Hamak Yoga’ya İlk Adım</span></a></li>
+            <li><a class="slot" href="#reserve" data-class="Salı 19:30, Derin Esnemeler"><time>19:30</time> <span>Derin Esnemeler</span></a></li>
+          </ul>
+        </div>
+        <div class="day">
+          <h3>Çarşamba</h3>
+          <ul>
+            <li><a class="slot" href="#reserve" data-class="Çarşamba 12:00, Kadın Bedeni İçin Yoga"><time>12:00</time> <span>Kadın Bedeni İçin Yoga</span></a></li>
+            <li><a class="slot" href="#reserve" data-class="Çarşamba 18:30, Yoga’ya İlk Adım"><time>18:30</time> <span>Yoga’ya İlk Adım</span></a></li>
+            <li><a class="slot" href="#reserve" data-class="Çarşamba 19:30, Güçlü &amp; Esnek"><time>19:30</time> <span>Güçlü &amp; Esnek</span></a></li>
+          </ul>
+        </div>
+        <div class="day">
+          <h3>Perşembe</h3>
+          <ul>
+            <li><a class="slot" href="#reserve" data-class="Perşembe 18:30, Çakra Yoga ve Meditasyon"><time>18:30</time> <span>Çakra Yoga ve Meditasyon</span></a></li>
+            <li><a class="slot" href="#reserve" data-class="Perşembe 19:30, Sinir Sistemi Regülasyonu"><time>19:30</time> <span>Sinir Sistemi Regülasyonu</span></a></li>
+          </ul>
+        </div>
+        <div class="day">
+          <h3>Cuma</h3>
+          <ul>
+            <li><a class="slot" href="#reserve" data-class="Cuma 12:00, Yerden Göğe Yoga"><time>12:00</time> <span>Yerden Göğe Yoga</span></a></li>
+            <li><a class="slot" href="#reserve" data-class="Cuma 18:30, Hamak Yoga"><time>18:30</time> <span>Hamak Yoga</span></a></li>
+          </ul>
+        </div>
+        <div class="day">
+          <h3>Cumartesi</h3>
+          <ul>
+            <li><a class="slot" href="#reserve" data-class="Cumartesi 14:00, Fonksiyonel Antrenman"><time>14:00</time> <span>Fonksiyonel Antrenman</span></a></li>
+            <li><a class="slot" href="#reserve" data-class="Cumartesi 19:00, Mat Pilates"><time>19:00</time> <span>Mat Pilates</span></a></li>
+          </ul>
+        </div>
+        <div class="day">
+          <h3>Pazar</h3>
+          <ul>
+            <li><a class="slot satsang" href="#reserve" data-class="Pazar 11:00, Satsang"><time>11:00</time> <span>Satsang</span></a></li>
+            <li><a class="slot" href="#reserve" data-class="Pazar 14:00, Hamakta Derin Esnemeler"><time>14:00</time> <span>Hamakta Derin Esnemeler</span></a></li>
+            <li><a class="slot" href="#reserve" data-class="Pazar 19:00, Yoga’ya İlk Adım"><time>19:00</time> <span>Yoga’ya İlk Adım</span></a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="satsang-note"><strong>Satsang nedir?</strong> Bir saatlik sessiz oturuş, kısa bir okuma ve açık sohbet. Deneyim gerekmez.</p>
+    </section>
+
+    <section class="more" id="more">
+      <article class="training">
+        <h2>Eğitmenlik eğitimi</h2>
+        <p>Ders vermek ya da kendi pratiğini daha iyi anlamak isteyenler için küçük gruplu bir program.</p>
+        <ul>
+          <li>On hafta sonu, mat ve hamak</li>
+          <li>Anatomi, akış kurma ve yoga felsefesi</li>
+          <li>Geri bildirimli ders anlatma pratiği</li>
+        </ul>
+      </article>
+      <article class="chart">
+        <h2>Doğum haritası okuması</h2>
+        <p>Doğum haritan üzerine birebir, rahat bir sohbet. Kendine dönüp bakmak için bir alan.</p>
+        <ul>
+          <li>60 dakika, yüz yüze veya çevrim içi</li>
+          <li>Doğum tarihin, saatin ve yerin yeterli</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="reserve" id="reserve">
+      <div>
+        <h2>Yerini ayır</h2>
+        <p>Ödeme gerekmez. Bu örnek bir form; yazdıkların kaydedilmez ve gönderilmez.</p>
+      </div>
+      <form id="reserve-form">
+        <label for="name">Adın</label>
+        <input id="name" type="text" autocomplete="name" required>
+        <label for="email">E-posta</label>
+        <input id="email" type="email" autocomplete="email" required>
+        <label for="class">Ders</label>
+        <select id="class" required>
+          <option value="">Bir ders seç</option>
+        </select>
+        <!-- script.js enables this button, so the form can never submit without it -->
+        <button class="button" type="submit" disabled>Yerimi ayır</button>
+        <p id="message" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>Rosewater Yoga hayali bir stüdyodur; bu sayfa tasarım örneği olarak hazırlandı.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
